@@ -3,5 +3,9 @@
   "compatibility_date": "2026-11-28",
   "assets": {
     "directory": "./public"
-  }
+  },
+  "routes": [
+    { "pattern": "joymu.app", "custom_domain": true },
+    { "pattern": "www.joymu.app", "custom_domain": true }
+  ]
 }
